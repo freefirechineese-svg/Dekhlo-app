@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">DEKHLO</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_following">Following</string>
+    <string name="nav_profile">Profile</string>
+    <string name="phase_badge">Phase 1 UI Preview</string>
+    <string name="phase_notice_body">Interactive frontend preview using sample data. Backend sync, auth, and live video streaming will connect in Phase 2.</string>
+    <string name="action_search">Search</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_share">Share</string>
+    <string name="action_like">Like</string>
+    <string name="action_comment">Comment</string>
+    <string name="action_save">Save</string>
+    <string name="action_follow">Follow</string>
+    <string name="action_following">Following</string>
+    <string name="action_watch_short">Watch Short</string>
+    <string name="action_browse_all">All Categories</string>
+    <string name="section_quick_shorts">Trending Shorts</string>
+    <string name="section_featured_feed">For You Feed</string>
+    <string name="section_following_creators">Your Creators</string>
+    <string name="search_hint">Search creators, videos, #tags…</string>
+    <string name="categories_title">Explore Categories</string>
+    <string name="upload_title">Create DEKHLO</string>
+    <string name="upload_preview_cta">Preview Upload (Phase 1)</string>
+    <string name="upload_pick_media">Pick Video or Cover Photo</string>
+    <string name="upload_change_media">Change Media</string>
+    <string name="comments_title">Comments</string>
+    <string name="comment_hint">Add a preview comment…</string>
+    <string name="empty_following_title">No Creators Followed Yet</string>
+    <string name="empty_following_body">Follow Indian creators from Home or Shorts to see their latest drops right here.</string>
+    <string name="discover_creators">Discover Creators</string>
+</resources>
